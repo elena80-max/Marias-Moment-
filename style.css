@@ -1,0 +1,408 @@
+body {
+
+    font-family: Arial, sans-serif;
+
+    text-align: center;
+
+    margin: 0;
+
+    padding: 30px 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #FFE1F0,
+            #F8C7E0,
+            #EEDCFF
+        );
+
+    color: #40364D;
+}
+
+color: #40364D;
+}
+
+
+/* ========================= */
+/* SCREENS */
+/* ========================= */
+
+.screen {
+
+    display: none;
+
+    max-width: 600px;
+
+    margin: auto;
+
+}
+
+
+/* ========================= */
+/* TITLE */
+/* ========================= */
+
+h1 {
+
+    font-size: 32px;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* ========================= */
+/* MAIN BUTTON */
+/* ========================= */
+
+.mainButton {
+
+    background: #9B7EDE;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 18px;
+
+    padding: 16px 25px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 0 #765DB3;
+
+    transition: 0.15s;
+
+}
+
+
+.mainButton:hover {
+
+    transform: translateY(-2px);
+
+}
+
+
+.mainButton:active {
+
+    transform: translateY(4px);
+
+    box-shadow:
+        0 2px 0 #765DB3;
+
+}
+
+
+/* ========================= */
+/* PHRASE BUTTONS */
+/* ========================= */
+
+.phraseButton {
+
+    width: 90%;
+
+    max-width: 450px;
+
+    margin: 10px auto;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 16px;
+
+    background: #FFFFFF;
+
+    color: #40364D;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 4px 12px rgba(80,60,100,0.12);
+
+    transition: 0.2s;
+
+}
+
+
+.phraseButton:hover {
+
+    background: #F0E9FF;
+
+    transform: scale(1.02);
+
+}
+
+
+/* ========================= */
+/* PLAYER BUTTONS */
+/* ========================= */
+
+.playerButton {
+
+    width: 90%;
+
+    max-width: 400px;
+
+    margin: 12px auto;
+
+    padding: 17px;
+
+    border: none;
+
+    border-radius: 18px;
+
+    color: white;
+
+    font-size: 19px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 10px rgba(0,0,0,0.12);
+
+    transition: 0.2s;
+
+}
+
+
+.playerButton:hover {
+
+    transform: scale(1.04);
+
+}
+
+
+/* ========================= */
+/* NEW PLAYER */
+/* ========================= */
+
+.newPlayerButton {
+
+    margin-top: 20px;
+
+    background: #FFF0C7;
+
+    color: #80652B;
+
+    border: 2px dashed #D6B65A;
+
+    border-radius: 16px;
+
+    padding: 13px 20px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+
+.newPlayerBox {
+
+    display: none;
+
+    margin: 20px auto;
+
+}
+
+
+.newPlayerBox input {
+
+    padding: 14px;
+
+    border-radius: 12px;
+
+    border: 2px solid #D8CBEA;
+
+    font-size: 17px;
+
+    width: 60%;
+
+    outline: none;
+
+}
+
+
+.addPlayerButton {
+
+    margin: 10px auto;
+
+    padding: 12px 20px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #F3A6B8;
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+}
+
+
+/* ========================= */
+/* MOOD BUTTONS */
+/* ========================= */
+
+.moodButton {
+
+    width: 90%;
+
+    max-width: 400px;
+
+    margin: 10px auto;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 16px;
+
+    background: #FFF;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 4px 10px rgba(0,0,0,0.08);
+
+}
+
+
+.moodButton:hover {
+
+    background: #FFF4D6;
+
+}
+
+
+/* ========================= */
+/* TEXT */
+/* ========================= */
+
+#lastPhrase,
+#selectedPhrase,
+#currentMood {
+
+    margin: 25px auto;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+}
+
+
+/* ========================= */
+/* SCORE */
+/* ========================= */
+
+#winnerMessage {
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    margin: 25px 0;
+
+}
+
+
+.chart {
+
+    height: 320px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-end;
+
+    gap: 25px;
+
+    margin: 30px auto;
+
+    padding: 20px;
+
+    border-bottom: 4px solid #40364D;
+
+    max-width: 500px;
+
+    overflow-x: auto;
+
+}
+
+
+.chartPlayer {
+
+    width: 80px;
+
+    height: 280px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+}
+
+
+.scoreNumber {
+
+    font-size: 21px;
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+
+}
+
+
+.bar {
+
+    width: 55px;
+
+    min-height: 5px;
+
+    border-radius:
+        12px 12px 0 0;
+
+    transition:
+        height 0.8s ease;
+
+}
+
+
+.chartPlayer p {
+
+    font-weight: bold;
+
+    margin-top: 10px;
+
+    max-width: 90px;
+
+    overflow-wrap: anywhere;
+
+}

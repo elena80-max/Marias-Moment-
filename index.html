@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Maria's Moment</title>
+    <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<!-- INTRO -->
+
+<div id="intro" class="screen">
+
+    <h1>🎉 MARIA'S MOMENT 🎉</h1>
+
+    <p>Ready to catch her in the act? 👀</p>
+
+    <button class="mainButton" onclick="showScreen('phrases')">
+        LET'S PLAY →
+    </button>
+
+</div>
+
+
+<!-- PHRASES -->
+
+<div id="phrases" class="screen">
+
+    <h1>🗣️ What did she say?</h1>
+
+    <button class="phraseButton" onclick="selectPhrase('Δεν είμαι καλά')">
+        🤒 Δεν είμαι καλά
+    </button>
+
+    <button class="phraseButton" onclick="selectPhrase('Κουράστηκα')">
+        😩 Κουράστηκα
+    </button>
+
+    <button class="phraseButton" onclick="selectPhrase('Πονάει η μέση μου')">
+        🦴 Πονάει η μέση μου
+    </button>
+
+    <button class="phraseButton" onclick="selectPhrase('Βαριέμαι')">
+        🥱 Βαριέμαι
+    </button>
+
+    <button class="phraseButton" onclick="selectPhrase('Νυστάζω')">
+        😴 Νυστάζω
+    </button>
+
+    <button class="phraseButton" onclick="selectPhrase('Πονάει το κεφάλι μου')">
+        🤕 Πονάει το κεφάλι μου
+    </button>
+
+    <button class="phraseButton" onclick="selectPhrase('Πονάει ο αυχένας μου')">
+        🙆 Πονάει ο αυχένας μου
+    </button>
+
+    <button class="phraseButton" onclick="selectPhrase('Θέλω να πάω σπίτι / να φύγω')">
+        🏠 Θέλω να πάω σπίτι / να φύγω
+    </button>
+
+    <button class="phraseButton" onclick="selectPhrase('Πεινάω')">
+        🍔 Πεινάω
+    </button>
+
+    <p id="lastPhrase">Καμία ατάκα ακόμα.</p>
+
+    <button class="mainButton" onclick="goToPointScreen()">
+        WHO GETS THE POINT? →
+    </button>
+
+</div>
+
+
+<!-- POINT -->
+
+<div id="point" class="screen">
+
+    <h1>🏆 Who gets the point?</h1>
+
+    <p id="selectedPhrase">No phrase selected.</p>
+
+    <div id="playerButtons"></div>
+
+    <button class="newPlayerButton" onclick="showNewPlayerBox()">
+        ＋ NEW PLAYER
+    </button>
+
+    <div id="newPlayerBox" class="newPlayerBox">
+
+        <input
+            type="text"
+            id="newPlayerName"
+            placeholder="Player's name"
+        >
+
+        <button class="addPlayerButton" onclick="addNewPlayer()">
+            ADD PLAYER
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- MOOD -->
+
+<div id="mood" class="screen">
+
+    <h1>😊 Today's Mood</h1>
+
+    <p>Πώς είναι σήμερα η Μαρία;</p>
+
+    <button class="moodButton" onclick="selectMood('Happy')">
+        😀 Happy
+    </button>
+
+    <button class="moodButton" onclick="selectMood('Angry')">
+        😡 Angry
+    </button>
+
+    <button class="moodButton" onclick="selectMood('AUHWGAY08U')">
+        👹 AUHWGAY08U
+    </button>
+
+    <button class="moodButton" onclick="selectMood('Sleepy')">
+        🥱 Sleepy
+    </button>
+
+    <button class="moodButton" onclick="selectMood('Good')">
+        😎 Good
+    </button>
+
+    <button class="moodButton" onclick="selectMood('Meh')">
+        😐 Meh
+    </button>
+
+    <p id="currentMood">No mood selected.</p>
+
+    <button class="mainButton" onclick="showScore()">
+        SEE SCORE →
+    </button>
+
+</div>
+
+
+<!-- SCORE -->
+
+<div id="score" class="screen">
+
+    <h1>🏆 Today's Score</h1>
+
+    <div id="winnerMessage"></div>
+
+    <div id="scoreChart" class="chart"></div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "Maria's Moment",
+  "short_name": "Maria's Moment",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F8C7E0",
+  "theme_color": "#F3A6B8",
+  "description": "Catch Maria in the act!",
+  "orientation": "portrait"
+}
